@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 176 48" role="img" aria-labelledby="title desc">
+  <title id="title">Каляша</title>
+  <desc id="desc">Графический знак кальяна и дыма</desc>
+  <path d="M12 10v28M12 24l17-14M12 24l17 14" fill="none" stroke="#b3df75" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M42 34h34M50 34V22c0-4 3-7 7-7h4c4 0 7 3 7 7v12" fill="none" stroke="#f1f3ef" stroke-width="4" stroke-linecap="round"/>
+  <path d="M57 11c-3-4 4-5 1-9M68 11c-3-4 4-5 1-9" fill="none" stroke="#b3df75" stroke-width="3" stroke-linecap="round"/>
+  <path d="M94 14h12v20H94zM106 14h12v20h-12zM118 14h12v20h-12zM130 14h12v20h-12z" fill="#b3df75" opacity=".9"/>
+  <circle cx="158" cy="34" r="4" fill="#e9a25f"/>
+</svg>
