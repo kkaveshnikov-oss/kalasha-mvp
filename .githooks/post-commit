@@ -1,0 +1,13 @@
+#!/bin/sh
+set -eu
+
+remote="${GIT_SYNC_REMOTE:-origin}"
+branch="$(git symbolic-ref --quiet --short HEAD || true)"
+
+if [ -z "$branch" ]; then
+  echo "git-sync: detached HEAD; commit kept local" >&2
+  exit 0
+fi
+
+echo "git-sync: pushing $branch to $remote"
+git push "$remote" "$branch"

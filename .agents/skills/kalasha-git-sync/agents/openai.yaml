@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kalasha Git Sync"
+  short_description: "Commit and push Kalasha code changes"
+  default_prompt: "Use $kalasha-git-sync to verify, commit, and push the Kalasha project changes."
